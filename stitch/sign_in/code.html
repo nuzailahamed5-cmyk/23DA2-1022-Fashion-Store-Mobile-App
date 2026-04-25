@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sign In | HYPEVAULT</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ffdbcc",
+                        "tertiary-fixed-dim": "#cec5b9",
+                        "primary": "#a04100",
+                        "secondary-fixed-dim": "#c9c6c5",
+                        "surface": "#fcf9f8",
+                        "primary-fixed-dim": "#ffb693",
+                        "on-tertiary-container": "#363128",
+                        "surface-bright": "#fcf9f8",
+                        "secondary-container": "#e5e2e1",
+                        "surface-container-highest": "#e5e2e1",
+                        "tertiary-container": "#a0988d",
+                        "surface-variant": "#e5e2e1",
+                        "surface-container-high": "#eae7e7",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#656464",
+                        "secondary": "#5f5e5e",
+                        "on-surface-variant": "#5a4136",
+                        "on-surface": "#1c1b1b",
+                        "surface-container": "#f0eded",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#572000",
+                        "on-tertiary-fixed-variant": "#4c463d",
+                        "tertiary-fixed": "#ebe1d4",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fcf9f8",
+                        "surface-dim": "#dcd9d9",
+                        "on-error": "#ffffff",
+                        "primary-container": "#ff6b00",
+                        "on-primary-fixed-variant": "#7a3000",
+                        "on-secondary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#351000",
+                        "surface-tint": "#a04100",
+                        "inverse-primary": "#ffb693",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#1f1b13",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-background": "#1c1b1b",
+                        "outline": "#8e7164",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#645d53",
+                        "outline-variant": "#e2bfb0",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-container-low": "#f6f3f2",
+                        "inverse-surface": "#313030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "20px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "gutter": "12px",
+                        "sm": "12px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "xs": "8px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Epilogue"],
+                        "headline-md": ["Epilogue"],
+                        "headline-xl": ["Epilogue"],
+                        "body-md": ["Epilogue"],
+                        "headline-lg": ["Epilogue"],
+                        "label-lg": ["Epilogue"],
+                        "body-lg": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                        "headline-md": ["20px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-xl": ["32px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg": ["24px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf9f8;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+<main class="flex-grow flex items-center justify-center px-margin py-xl relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary-container rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-secondary rounded-full blur-[120px]"></div>
+</div>
+<div class="w-full max-w-[420px] z-10">
+<div class="flex flex-col items-center mb-xl">
+<div class="mb-lg">
+<span class="text-headline-xl font-black italic tracking-tighter text-on-background uppercase">HYPEVAULT</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface mb-xs">Welcome Back</h1>
+<p class="text-body-md font-body-md text-secondary">Enter your credentials to access your vault.</p>
+</div>
+<div class="bg-surface-container-lowest p-lg md:p-xl rounded-xl shadow-2xl space-y-lg border border-surface-container-high">
+<div class="space-y-sm">
+<label class="text-label-lg font-label-lg text-on-surface block" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-secondary" data-icon="mail">mail</span>
+<input class="w-full bg-surface-container-low border-none rounded-lg pl-[48px] pr-md py-md text-body-md focus:ring-2 focus:ring-primary-container outline-none transition-all placeholder:text-secondary-fixed-dim" id="email" placeholder="collector@hypevault.com" type="email"/>
+</div>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between items-center">
+<label class="text-label-lg font-label-lg text-on-surface block" for="password">Password</label>
+<a class="text-label-sm font-label-sm text-primary hover:opacity-80 transition-opacity" href="#">Forgot Password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-secondary" data-icon="lock">lock</span>
+<input class="w-full bg-surface-container-low border-none rounded-lg pl-[48px] pr-md py-md text-body-md focus:ring-2 focus:ring-primary-container outline-none transition-all placeholder:text-secondary-fixed-dim" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-md top-1/2 -translate-y-1/2 text-secondary hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<div class="pt-sm">
+<button class="w-full bg-primary-container text-on-primary-container font-label-lg text-label-lg py-md px-lg rounded-full shadow-lg hover:shadow-xl active:scale-95 transition-all flex items-center justify-center gap-xs">
+                        Sign In
+                        <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="relative flex items-center py-sm">
+<div class="flex-grow border-t border-surface-container-high"></div>
+<span class="flex-shrink mx-md text-label-sm font-label-sm text-secondary uppercase tracking-widest">Or continue with</span>
+<div class="flex-grow border-t border-surface-container-high"></div>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<button class="flex items-center justify-center gap-xs py-sm px-md border border-surface-container-high rounded-lg hover:bg-surface-container-low active:scale-95 transition-all text-label-lg font-label-lg">
+<img alt="Google Logo" class="w-5 h-5" data-alt="Official Google icon with colorful G logo on a white circular background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmLPLC3HGfn01-STqWwvKy5bKga_g6mbEYtmBGbXKolEnH_bvgjicG6Tx0jXbO9sYN-T7EijMoG4zHG_4zqHKYiwnUKLLNrw_nc3PbHAJdZHC5iaFoRDvar5_XuU0N7jyGo4wf0kCAoUb54l3xSusC7Vz9MvQgx2-G5vEfU0nQXXt9QT-pVx0SaYmStMnZOIA1i2Nt2hXtf746RwK7kG6W4hNJgcj2l-kjqn0xBWJCk4toEPwa7IWW8Bn5yPVhwnVItagLtnwwNKKk"/>
+                        Google
+                    </button>
+<button class="flex items-center justify-center gap-xs py-sm px-md border border-surface-container-high rounded-lg hover:bg-surface-container-low active:scale-95 transition-all text-label-lg font-label-lg">
+<span class="material-symbols-outlined" data-icon="apple" data-weight="fill">ios</span>
+                        Apple
+                    </button>
+</div>
+</div>
+<div class="mt-xl text-center">
+<p class="text-body-md font-body-md text-secondary">
+                    New collector? 
+                    <a class="text-on-surface font-label-lg text-label-lg hover:text-primary transition-colors underline decoration-primary-container decoration-2 underline-offset-4" href="#">Create Account</a>
+</p>
+</div>
+</div>
+</main>
+<div class="px-margin py-lg border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-md">
+<div class="flex gap-lg">
+<a class="text-label-sm font-label-sm text-secondary hover:text-on-surface transition-colors uppercase tracking-widest" href="#">Privacy Policy</a>
+<a class="text-label-sm font-label-sm text-secondary hover:text-on-surface transition-colors uppercase tracking-widest" href="#">Terms of Service</a>
+</div>
+<p class="text-label-sm font-label-sm text-secondary uppercase tracking-widest">© 2024 HYPEVAULT STUDIO. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="fixed top-0 right-0 w-1/3 h-full hidden lg:block overflow-hidden">
+<div class="w-full h-full relative">
+<img alt="Streetwear Detail" class="w-full h-full object-cover grayscale brightness-75 contrast-125" data-alt="Cinematic close-up of premium leather sneakers and streetwear fabrics with high-contrast shadows and dramatic studio lighting, minimalist vibe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBneDg22EwKcPOFteq691A24snpkJ7PftkMq9k39qjkIlDqV2wK5fTvywp5Jabx97UrCK7mTQ-t_xDtNlFsD4UEwWnhRqDYBUpctUdElcGelNxgvUCuMzPRh4BHoSAhMrXB5BFSNcBujakzzIrlXbwQOkTB8ya_g5qNA1wgtUh6Du0JAuJMUVY1DVSBXwm3ytRHYPo5CxAbqdkLv7reaqDvS_GXXWTskpYcQPtWOHW97jSqGbrP3jQTfzcpgbP21ZhLuFHChTLHXewo"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background to-transparent"></div>
+<div class="absolute bottom-xl left-xl right-xl p-lg bg-on-background/80 backdrop-blur-md rounded-xl border border-white/10">
+<p class="text-primary-container text-label-sm font-label-sm mb-xs uppercase tracking-[0.2em]">Latest Drop</p>
+<h3 class="text-white text-headline-md font-headline-md italic mb-xs">AIR MAX 1 '86 OG</h3>
+<p class="text-white/60 text-body-md">Exclusive access available for verified members only. Verify your identity to enter the vault.</p>
+</div>
+</div>
+</div>
+</body></html>

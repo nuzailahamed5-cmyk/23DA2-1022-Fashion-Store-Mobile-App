@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffdbcc",
+                    "tertiary-fixed-dim": "#cec5b9",
+                    "primary": "#a04100",
+                    "secondary-fixed-dim": "#c9c6c5",
+                    "surface": "#fcf9f8",
+                    "primary-fixed-dim": "#ffb693",
+                    "on-tertiary-container": "#363128",
+                    "surface-bright": "#fcf9f8",
+                    "secondary-container": "#e5e2e1",
+                    "surface-container-highest": "#e5e2e1",
+                    "tertiary-container": "#a0988d",
+                    "surface-variant": "#e5e2e1",
+                    "surface-container-high": "#eae7e7",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#656464",
+                    "secondary": "#5f5e5e",
+                    "on-surface-variant": "#5a4136",
+                    "on-surface": "#1c1b1b",
+                    "surface-container": "#f0eded",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#572000",
+                    "on-tertiary-fixed-variant": "#4c463d",
+                    "tertiary-fixed": "#ebe1d4",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fcf9f8",
+                    "surface-dim": "#dcd9d9",
+                    "on-error": "#ffffff",
+                    "primary-container": "#ff6b00",
+                    "on-primary-fixed-variant": "#7a3000",
+                    "on-secondary-fixed-variant": "#474646",
+                    "on-primary-fixed": "#351000",
+                    "surface-tint": "#a04100",
+                    "inverse-primary": "#ffb693",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed": "#1f1b13",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-background": "#1c1b1b",
+                    "outline": "#8e7164",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary": "#645d53",
+                    "outline-variant": "#e2bfb0",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-container-low": "#f6f3f2",
+                    "inverse-surface": "#313030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin": "20px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "gutter": "12px",
+                    "sm": "12px",
+                    "xl": "32px",
+                    "base": "4px",
+                    "xs": "8px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Epilogue"],
+                    "headline-md": ["Epilogue"],
+                    "headline-xl": ["Epilogue"],
+                    "body-md": ["Epilogue"],
+                    "headline-lg": ["Epilogue"],
+                    "label-lg": ["Epilogue"],
+                    "body-lg": ["Epilogue"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                    "headline-md": ["20px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-xl": ["32px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg": ["24px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "1.0", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Epilogue', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-stone-50/80 dark:bg-zinc-950/80 backdrop-blur-md font-['Epilogue'] font-black tracking-tighter uppercase docked full-width top-0 z-50 sticky border-none flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-500 cursor-pointer hover:opacity-80 transition-opacity active:scale-95 duration-200 transition-all" data-icon="menu">menu</span>
+</div>
+<div class="text-2xl font-black italic tracking-tighter text-zinc-950 dark:text-white">
+            HYPEVAULT
+        </div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-500 cursor-pointer hover:opacity-80 transition-opacity active:scale-95 duration-200 transition-all" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</header>
+<main class="max-w-xl mx-auto px-margin py-xl flex flex-col items-center text-center">
+<!-- Success Visual Anchor -->
+<div class="w-24 h-24 bg-primary-container rounded-full flex items-center justify-center mb-lg shadow-lg">
+<span class="material-symbols-outlined text-white text-5xl" data-icon="check" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<!-- Success Message -->
+<h1 class="font-headline-xl text-headline-xl text-zinc-950 mb-xs">Success!</h1>
+<p class="font-body-lg text-body-lg text-secondary mb-xl">Your order is confirmed and will be processed immediately.</p>
+<!-- Order Info Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-lg border border-surface-container shadow-sm mb-xl text-left">
+<div class="flex justify-between items-center mb-lg border-b border-surface-container pb-md">
+<div>
+<span class="font-label-sm text-label-sm text-secondary block mb-1">ORDER NUMBER</span>
+<span class="font-headline-md text-headline-md text-on-background">#HV-82941-Z</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary block mb-1">DATE</span>
+<span class="font-label-lg text-label-lg text-on-background">OCT 24, 2023</span>
+</div>
+</div>
+<!-- Summary List -->
+<div class="space-y-md">
+<div class="flex gap-md items-center">
+<div class="w-20 h-20 bg-surface-container rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Product" class="w-full h-full object-cover" data-alt="Close-up of a premium designer white sneaker with orange accents on a neutral minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP2t4sfCE49LKtINqpZXs3-FB2UlSkHUjEQ630L4jDqFJhh2L_OiwkdjId48bRFBumyAZE-vZvFgKwRWRg-A_-BqF2tOJuSbj3FXxBO_MTupg_oxdistx5Hz-cqePzZl58l0e-Bq-3ckw4pdEb3lZXX7MR0FqxSObpG-byEIi8-yANfDNAsLFqfPr07PapWqmJ9nwjrrI7rEMuXUjCKG_jqNAFLxap95YCUfW0qZ9EzJB2yoZb01e3WMq-LznaNiPbPug9aJgU-bey"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-label-lg text-label-lg text-on-background">VAULT S1 'VOLT'</h3>
+<p class="font-body-md text-body-md text-secondary">Size: US 10.5 | Qty: 1</p>
+</div>
+<div class="font-label-lg text-label-lg text-on-background">$240.00</div>
+</div>
+<div class="flex gap-md items-center">
+<div class="w-20 h-20 bg-surface-container rounded-lg overflow-hidden flex-shrink-0">
+<img alt="Product" class="w-full h-full object-cover" data-alt="Oversized minimalist black streetwear hoodie with a high quality cotton texture and orange brand embroidery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU9Ah7v5YpgUPRwBls6rl8hxXctGSNhIqP9W0iFMh4uX5xHExD8ObTbkGAXcwUTKJH4c9X5rr3i-hhGSMrq2JvQ0Tb_MEN6Bm1OiztmstRRv8zu2cPKmozA8fGXjwoROd6b1IcLt_RLqNhyhFbsd_pMciBgWGb-HNOriXkdaHbFD3HebInyCqLMIttaFRlShbvV0F2xDhqu7r9QtbzgfH30vyN3CpeHD4O0kXNQspswEoV23Mh33G770JCpvv9IJAjGAYbKCrw72e8"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-label-lg text-label-lg text-on-background">CORE HOODIE 'ONYX'</h3>
+<p class="font-body-md text-body-md text-secondary">Size: L | Qty: 1</p>
+</div>
+<div class="font-label-lg text-label-lg text-on-background">$120.00</div>
+</div>
+</div>
+<!-- Totals -->
+<div class="mt-lg pt-lg border-t border-surface-container space-y-xs">
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-secondary">Subtotal</span>
+<span class="font-body-md text-body-md text-on-background">$360.00</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md text-body-md text-secondary">Shipping</span>
+<span class="font-body-md text-body-md text-on-background">FREE</span>
+</div>
+<div class="flex justify-between pt-xs">
+<span class="font-headline-md text-headline-md text-on-background">Total</span>
+<span class="font-headline-md text-headline-md text-orange-600">$360.00</span>
+</div>
+</div>
+</div>
+<!-- Call to Actions -->
+<div class="w-full space-y-md">
+<button class="w-full bg-primary-container text-white py-lg rounded-full font-label-lg text-label-lg uppercase tracking-widest hover:opacity-90 active:scale-[0.98] transition-all shadow-lg">
+                Back to Shop
+            </button>
+<button class="w-full bg-transparent border border-outline text-on-background py-lg rounded-full font-label-lg text-label-lg uppercase tracking-widest hover:bg-surface-container-low transition-colors">
+                Track My Order
+            </button>
+</div>
+<!-- Marketing Banner (Black Card Style) -->
+<div class="mt-xl w-full bg-zinc-950 rounded-2xl p-lg flex items-center justify-between overflow-hidden relative group">
+<div class="relative z-10">
+<p class="font-label-sm text-label-sm text-orange-500 mb-1 tracking-widest">LOYALTY PROGRAM</p>
+<h4 class="font-headline-md text-headline-md text-white">Join the Vault</h4>
+<p class="font-body-md text-body-md text-zinc-400 mt-2">Get early access to drops.</p>
+</div>
+<span class="material-symbols-outlined text-orange-600 text-5xl opacity-20 transform translate-x-4 group-hover:scale-110 transition-transform" data-icon="bolt">bolt</span>
+</div>
+<div class="mt-xl flex items-center gap-xs text-secondary mb-xl">
+<span class="material-symbols-outlined text-sm" data-icon="lock" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-label-sm text-label-sm uppercase tracking-tighter">Secure Checkout by HypeVault</span>
+</div>
+</main>
+<!-- Success Page Logic: No Bottom Navigation as per UI requirements for transactional success -->
+</body></html>
